@@ -1,11 +1,11 @@
 {
-  "generated": "Using autoprefixer v10.7.0",
+  "generated": "Using autoprefixer v10.7.1",
   "browsers": [
-    "and_chr 157",
-    "and_ff 160",
+    "and_chr 158",
+    "and_ff 161",
     "and_qq 14.9",
     "and_uc 15.5",
-    "android 157",
+    "android 158",
     "chrome 109",
     "chrome 146",
     "chrome 151",
@@ -23,12 +23,14 @@
     "firefox 153",
     "firefox 157",
     "firefox 158",
-    "firefox 159",
     "firefox 160",
+    "firefox 161",
     "ios_saf 18.5-18.7",
     "ios_saf 26.5",
     "ios_saf 26.6",
     "ios_saf 27.0",
+    "ios_saf 27.1",
+    "ios_saf 27.2",
     "kaios 2.5",
     "kaios 3.0-3.1",
     "op_mini all",
@@ -1220,7 +1222,7 @@
     },
     "-moz-text-size-adjust": {
       "keep": true,
-      "msg": "required by Firefox for Android 160 and later"
+      "msg": "required by Firefox for Android 161 and later"
     },
     "-o-text-size-adjust": {
       "keep": false,
