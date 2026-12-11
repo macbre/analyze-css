@@ -41,7 +41,7 @@
     "browserslist": "^4.11.1",
     "check-dts": "^2.0.1",
     "eslint": "^10.0.2",
-    "eslint-config-prettier": "10.1.9",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-node": "^11.1.0",
     "globals": "^17.0.0",
     "jest": "^30.0.3",
